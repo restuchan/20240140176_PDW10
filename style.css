@@ -1,0 +1,125 @@
+:root {
+    --f1-red: #e10600;
+    --f1-black: #15151e;
+    --f1-dark: #0b0b0d;
+    --f1-white: #ffffff;
+    --f1-grey: #38383f;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Titillium Web', sans-serif;
+}
+
+body {
+    background-color: var(--f1-dark);
+    background-image: linear-gradient(45deg, #0b0b0d 25%, #15151e 25%, #15151e 50%, #0b0b0d 50%, #0b0b0d 75%, #15151e 75%, #15151e 100%);
+    background-size: 56.57px 56.57px; /* Pola sirkuit balap halus */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: var(--f1-black);
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 0 40px 0 40px; /* Potongan sudut gaya F1 */
+    border-top: 5px solid var(--f1-red);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    color: var(--f1-white);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+input[type="text"], select, input[type="date"], textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--f1-grey);
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--f1-red);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.radio-section {
+    background: #1f1f27;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.radio-container {
+    display: block;
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--f1-red);
+    color: white;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #ff1801;
+    transform: skew(-5deg); /* Efek miring saat hover */
+}
+
+/* Responsif Mobile */
+@media (max-width: 480px) {
+    .row { grid-template-columns: 1fr; }
+    .container { padding: 20px; }
+}
